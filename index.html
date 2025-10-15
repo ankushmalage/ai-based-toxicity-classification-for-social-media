@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<!-- Declares that this is an HTML5 document -->
+<html lang="en">
+  <!-- Defines the root element of the HTML page, with language set to English -->
+
+  <head>
+    <meta charset="UTF-8" />
+    <!-- Sets character encoding to UTF-8 (supports most characters) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes the page responsive for all screen sizes -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- Links external CSS file for styling -->
+    <title>AI BASED TOXICITY CLASSIFICATION FOR SOCIAL MEDIA</title>
+    <!-- Title shown in the browser tab -->
+  </head>
+
+  <body>
+    <!-- ================= PAGE 1: Signup ================= -->
+    <div class="container page active" id="signupPage">
+      <!-- Signup container; 'active' means this page is visible by default -->
+      <div class="right">
+        <!-- Right side of signup section -->
+        <h2>Create new account</h2>
+        <!-- Page heading -->
+
+        <!-- Signup form -->
+        <form id="registerForm" action="/post" method="POST">
+          <!-- Form to send data to server using POST request -->
+          <input
+            type="name"
+            placeholder="Enter your name"
+            name="Username"
+            required
+          />
+          <!-- Input field for username -->
+          <input type="email" placeholder="E-mail" name="email" required />
+          <!-- Input field for email -->
+          <input
+            type="password"
+            placeholder="Enter password"
+            name="password"
+            required
+          />
+          <!-- Input field for password -->
+          <button type="submit">Sign Up</button>
+          <!-- Submit button for signup -->
+        </form>
+
+        <!-- Switch to login page link -->
+        <div class="link">
+          Already have an account? <a onclick="showLogin()">LogIn</a>
+          <!-- On click, triggers JS function to show login page -->
+        </div>
+
+        <br /><br />
+        <p id="registerMessage"></p>
+        <!-- Placeholder to display signup success/error message dynamically -->
+      </div>
+
+      <!-- Left side branding text -->
+      <div class="left">
+        <h1>AI BASED</h1>
+        <h1>TOXICITY</h1>
+        <h1>CLASSIFICATION</h1>
+        <h1>FOR</h1>
+        <h1>SOCIAL MEDIA</h1>
+      </div>
+    </div>
+
+    <!-- ================= PAGE 2: Login ================= -->
+    <div class="container page" id="loginPage">
+      <!-- Login container; hidden by default since no 'active' class -->
+
+      <!-- Left side branding text -->
+      <div class="left">
+        <h1>AI BASED</h1>
+        <h1>TOXICITY</h1>
+        <h1>CLASSIFICATION</h1>
+        <h1>FOR</h1>
+        <h1>SOCIAL MEDIA</h1>
+      </div>
+
+      <div class="right">
+        <!-- Right side of login section -->
+        <h2>Login</h2>
+        <!-- Page heading -->
+
+        <!-- Login form -->
+        <form id="loginForm" action="/login" method="POST">
+          <!-- Form sends login credentials to server -->
+          <input type="email" placeholder="E-mail" name="email" required />
+          <!-- Input field for email -->
+          <input
+            type="password"
+            placeholder="Enter password"
+            name="password"
+            required
+          />
+          <!-- Input field for password -->
+          <button type="submit">Log In</button>
+          <!-- Submit button for login -->
+        </form>
+
+        <!-- Switch to signup page link -->
+        <div class="link">
+          Don’t have an account? <a onclick="showSignup()">Create</a>
+          <!-- On click, triggers JS function to show signup page -->
+          <br /><br />
+          <p id="loginMessage"></p>
+          <!-- Placeholder to display login success/error message dynamically -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Linking external JavaScript file for page toggle and form handling -->
+    <script src="script.js"></script>
+  </body>
+</html>

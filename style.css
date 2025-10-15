@@ -1,0 +1,134 @@
+/* Apply default style to whole page */
+body {
+  font-family: Arial, sans-serif; /* Font for the whole page */
+  background: #f5f5f5;           /* Light gray background */
+  display: flex;                 /* Flexbox for centering */
+  justify-content: center;       /* Horizontal center */
+  align-items: center;           /* Vertical center */
+  height: 100vh;                 /* Full viewport height */
+  margin: 0;                     /* Remove default margins */
+}
+
+/* Main container for login/signup */
+.container {
+  background: white;             /* White background */
+  border: 2px solid #333;        /* Dark border */
+  display: flex;                 /* Flex layout for left & right sections */
+  flex-direction: row;           /* Side-by-side layout */
+  justify-content: center;       /* Center content horizontally */
+  align-items: center;           /* Center content vertically */
+  gap: 30px;                     /* Space between left & right */
+  border-radius: 10px;           /* Rounded corners */
+  overflow: hidden;              /* Hide overflow */
+  padding: 50px;                 /* Inner spacing */
+}
+
+/* Both left and right sections */
+.left,
+.right {
+  padding: 20px;                 /* Inner spacing */
+}
+
+/* Left section (welcome / branding part) */
+.left {
+  height: 366px;                 /* Fixed height */
+  display: flex;                 /* Flexbox layout */
+  flex-direction: column;        /* Stack items vertically */
+  justify-content: center;       /* Center vertically */
+  align-items: center;           /* Center horizontally */
+  border-radius: 20px;           /* Rounded corners */
+  position: relative;            /* For future positioning */
+  font-family: "Comic Sans MS", cursive, sans-serif; /* Fun font style */
+  background: linear-gradient(135deg, #4e72dfc3,  #1cc88a); /* Gradient background */
+}
+
+/* Adjust height for signup page */
+.signupPage .left {
+  height: 100%;                  /* Full available height */
+}
+
+/* Heading inside left section */
+.left h1 {
+  font-size: 24px;               /* Bigger font */
+  margin: 10px 0;                /* Vertical spacing */
+}
+
+/* Heading inside right section */
+.right h2 {
+  margin-bottom: 15px;           /* Space below heading */
+}
+
+/* Input fields (text, password, email, etc.) */
+input {
+  display: block;                /* Each input takes a new line */
+  width: 100%;                   /* Full width */
+  padding: 10px;                 /* Inner spacing */
+  margin: 8px 0;                 /* Vertical spacing */
+  border: 1px solid #aaa;        /* Light border */
+  border-radius: 5px;            /* Rounded corners */
+}
+
+/* Buttons (login, signup, etc.) */
+button {
+  padding: 10px;                 /* Inner spacing */
+  width: 100%;                   /* Full width */
+  background: rgba(0, 136, 255, 0.633); /* Blue background */
+  color: white;                  /* White text */
+  border: none;                  /* Remove default border */
+  border-radius: 3px;            /* Small rounded corners */
+  cursor: pointer;               /* Pointer cursor */
+  margin: 10px;                  /* Space around button */
+  border: 2px solid #0c1612;     /* Dark border */
+}
+
+/* Button hover effect */
+button:hover {
+  border-radius: 20px;           /* More rounded corners */
+  background: rgba(0, 72, 255, 0.798); /* Darker blue */
+}
+
+/* Styling for the "link" section (like "Don't have an account?") */
+.link {
+  text-align: center;            /* Centered text */
+  margin-top: 10px;              /* Space above */
+}
+
+.link a {
+  color: blue;                   /* Blue link */
+  text-decoration: none;         /* Remove underline */
+  font-weight: bold;             /* Bold text */
+  cursor: pointer;               /* Pointer on hover */
+}
+
+/* Small top-right message (like "Welcome back") */
+.top-right {
+  text-align: right;             /* Align text to right */
+  font-size: 14px;               /* Smaller font */
+}
+
+/* Hide all pages by default */
+.page {
+  display: none;
+}
+
+/* Show only active page */
+.page.active {
+  display: flex;                 /* Flex layout when active */
+}
+
+/* Messages for login/signup */
+#loginMessage, 
+#registerMessage {
+  font-weight: bold;             /* Bold text */
+  margin-top: 10px;              /* Space above message */
+}
+
+/* Error message style */
+.error {
+  color: red;                    /* Red text */
+}
+
+/* Success message style */
+.success {
+  color: green;                  /* Green text */
+}

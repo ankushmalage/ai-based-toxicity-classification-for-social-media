@@ -1,0 +1,172 @@
+/* Feedback page styles - centered container + compact thank-you box */
+
+/* Reset + base */
+* { box-sizing: border-box; } /* Make padding/border included in element’s total width/height */
+html, body {
+  height: 100%;                    /* Make page fill full height */
+  margin: 0;                       /* Remove default margins */
+  font-family: "Segoe UI", Roboto, Arial, sans-serif; /* Set clean, modern fonts */
+  background: #f5f7fb;             /* Light gray background for whole page */
+  color: #222;                     /* Default text color */
+}
+
+/* Page centers the container both vertically and horizontally */
+body {
+  display: flex;                   /* Use flex layout on body */
+  align-items: center;             /* Vertically center content */
+  justify-content: center;         /* Horizontally center content */
+  padding: 20px;                   /* Add breathing space around edges */
+}
+
+/* Main container: fixed width feel but responsive and centered */
+.container {
+  width: 800px;                    /* Base width for desktops */
+  max-width: 96%;                  /* Shrinks on small screens */
+  display: flex;                   /* Flex layout for its children */
+  flex-direction: column;          /* Stack items vertically */
+  gap: 16px;                       /* Space between children */
+  align-items: stretch;            /* Children take full width */
+  min-height: 360px;               /* Prevent excessive shrinking */
+}
+
+/* Welcome area inside container */
+.wish {
+  text-align: center;              /* Center-align greeting text */
+}
+.welcome-text {
+  margin: 0;                       /* Remove default spacing */
+  font-size: 1.3rem;               /* Slightly large font for welcome line */
+}
+
+/* Card for the form */
+.form-card {
+  background: #ffffff;             /* White card background */
+  padding: 18px;                   /* Inner spacing */
+  border-radius: 12px;             /* Rounded corners */
+  box-shadow: 0 6px 18px rgba(20,30,60,0.06); /* Soft shadow for depth */
+  min-height: 220px;               /* Keep card height stable */
+  display: flex;                   /* Flex so content can be centered/aligned */
+  align-items: flex-start;         /* Start-align form content vertically */
+  justify-content: center;         /* Center horizontally */
+}
+
+/* The form itself */
+#feedbackForm { width: 100%; }      /* Form spans card width */
+
+/* Form title */
+.form-title {
+  margin: 0 0 8px 0;               /* Bottom spacing only */
+  font-size: 1.1rem;               /* Medium font size */
+}
+
+/* Textarea */
+#feedbackInput {
+  width: 100%;                     /* Full width */
+  min-height: 120px;               /* Minimum typing area */
+  max-height: 320px;               /* Prevent it from getting too tall */
+  padding: 12px 14px;              /* Inner padding for text */
+  border-radius: 10px;             /* Smooth edges */
+  border: 1px solid rgba(20,30,60,0.08); /* Light gray border */
+  resize: vertical;                /* Allow vertical resizing only */
+  font-size: 14px;                 /* Readable text size */
+  line-height: 1.4;                /* Comfortable line spacing */
+  outline: none;                   /* Remove default focus outline */
+}
+
+/* Buttons row inside form */
+.form-row {
+  margin-top: 12px;                /* Space above buttons */
+  display:flex;                    /* Flexbox for layout */
+  gap: 10px;                       /* Horizontal gap between buttons */
+  justify-content: flex-end;       /* Align buttons to right */
+  align-items: center;             /* Center vertically */
+}
+
+/* Button styles */
+.btn {
+  padding: 8px 14px;               /* Clickable size */
+  border-radius: 10px;             /* Rounded corners */
+  border: none;                    /* No default border */
+  cursor: pointer;                 /* Pointer on hover */
+  background: #e6eef9;             /* Pale blue background */
+  color: #153b7a;                  /* Dark blue text */
+  font-weight: 600;                /* Slightly bold text */
+}
+.btn.primary { background: #2f8bff; color: white; } /* Main action button */
+.btn.danger  { background: #ff5a5a; color: white; } /* Delete/Cancel button */
+
+/* small feedback message area */
+.feedback-msg {
+  margin-top: 10px;                /* Space above message */
+  min-height: 20px;                /* Reserve height even if empty */
+  color: #118844;                  /* Green for success messages */
+  font-weight: 600;                /* Bold to stand out */
+}
+
+/* ================= Thank-you box (compact) ================= */
+.thankyou-box {
+  align-self: center;              /* Center inside container */
+  width: 100%;                     /* Full width up to max */
+  max-width: 360px;                /* Constrain on large screens */
+  background: #ffffff;             /* White background */
+  padding: 18px;                   /* Inner spacing */
+  border-radius: 12px;             /* Rounded corners */
+  box-shadow: 0 8px 28px rgba(20,30,60,0.08); /* Larger shadow for pop-out */
+  text-align: center;              /* Center all text */
+  margin-top: 10vh;                /* Push down from top a bit */
+}
+
+/* small note */
+.small-note {
+  margin: 8px 0 12px;              /* Vertical spacing */
+  color: #666;                     /* Muted gray text */
+  font-size: 13px;                 /* Small font */
+}
+
+/* Buttons inside thank you area */
+.BtnFeed {
+  display:flex;                    /* Align buttons horizontally */
+  gap:10px;                        /* Space between them */
+  justify-content: center;         /* Center them in container */
+}
+
+/* hidden helper */
+.hidden { display: none !important; } /* Utility to fully hide elements */
+
+/* screen-reader only label helper */
+.sr-only {
+  position:absolute;               /* Position off-screen */
+  left:-9999px;
+  top:auto;
+  width:1px;
+  height:1px;
+  overflow:hidden;                 /* Keep accessible for screen readers */
+}
+
+/* Responsive tweaks */
+@media (max-width:560px) {
+  .container { width: 100%; padding: 0 12px; min-height: 320px; } /* Make container full width on small screens */
+  .form-card { min-height: 200px; }                                /* Reduce card height */
+  .thankyou-box { max-width: 320px; }                              /* Narrow thank-you box */
+}
+
+/* ADD THESE STYLES TO THE END OF feedback.css */
+
+/* Video player card */
+.video-card {
+  background: #ffffff;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(20, 30, 60, 0.06);
+}
+
+.video-title {
+  margin: 0 0 12px 0;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+#videoPlayer {
+  border-radius: 8px;
+  background-color: #000; /* Black background for player */
+}
